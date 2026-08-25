@@ -1,4 +1,4 @@
-import BaiTapThucHanhLayout from './Component/BaiTapThucHanhLayout.jsx'
+import BaiTapThucHanhLayout from './  Component/BaiTapThucHanhLayout.jsx'
 
 function App() {
   return <BaiTapThucHanhLayout />
